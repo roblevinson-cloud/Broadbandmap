@@ -42,6 +42,7 @@
         "https://metroconet.com/city/lexington",
         "https://metroconet.com/city/madison",
         "https://metroconet.com/city/norfolk",
+        "https://metroconet.com/city/palm-coast",
         "https://metroconet.com/city/plainfield",
         "https://metroconet.com/city/portage",
         "https://metroconet.com/city/st-charles",
@@ -395,7 +396,8 @@
         "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOVR1bm5LTFAtY3VJMndDbjdkdVJjUk9TS2NGNjRvdmNneUVMSGs0dlZWbHdLcTVwZkRKM0NZVjUwRGkwOExWakQxa2lQdEptU0ZPMUlIU1NSVlA0aG9HblREb2pjakozUWhJbzJzcGVHZjdzVEpuSnFQdWZVbzVFTWRMYUhXRVRIMWtONzQ1dzdQdGIxd2k5alpTbWpTU2ZjTTNEUWlsVVZydm4xZjBmYWs2RnBHQ0tTZjhZVGlVZTJhTUI5M3c?oc=5",
         "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZWdUQnRVOERqbEpNdkJ2cV9qR3licVNVemd5UkhocXQ1VWRtdnhQaFhEaUI2U21sV3VZNUV2Nkw1R1QzaHNuY180M1hDZGUwanZNYnFqZTlFNlZOQ3hRTnphVHZrdFlaa0hEdlZxT0hJS3pnQ3EwOUFlREhZdkFYb05WYzRMZTAxYnpnNVpPTmE3d0RzUVBycnlOWWJKZ1FqVmtsQzN2cTU3SkREc1V5VGZJWDlObFRwVVAweU4wMzJ3UGt6QXZF?oc=5",
         "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYVNQVXJUdWdFejlQRWVjYXN3RG9WMHpfQTZBdXVyX0tfOGpyZGg1eUZpREZZeUw2VzhvQl9RQkk2OGM3LUlHaUtwS0h5MTlqSkJ0R2t4bExHaVZ3UmxSRkFkZ05jc3J5RFVNTEFpSzdJb3FwRFlCNmRXOU43Nm5NaTlWWm5Sb1NiVEJZdS04alMxNVpsWHdCMVI1QV92ZWdVVUFtZ3IyMlMzdkpLUFJuMzZhV3Y1bmpqR0FrSnhvQTJmSFRyaFBCUNIB3AFBVV95cUxPMkNHay1zQTc0b1VweUhMRVJ2YTVmYlRUYnVXZmxPUy1HX3hOM0RzaG4wYlpRT25aMzNkenhTbEVnOWh2NHJyU0JRb2xvSFlsUHpQY2xjWWtQS3hNbzNGVVYwU00zN3g3LVlmMnVWYzZBX2VEQUtmMm92ZFpJREkzV2xUTWNUamJSM2NfcEt4a1kzQVRWRnR2RkRhZmlwNjR3VHUyMHN6dGc1VFQ3UjdVSGJBZDM2QkxKWWRfLWIyWUY0T1FNeTh2eWVrNkN3cFhrbFl2ZEpYQ3c2eUdQ?oc=5",
-        "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS3pfSXBhNDRieXVDaXk3WldFU2cxaVlOel9lT2NxTGR3WlJ6MXhtelBBblNEV0xsYm1PdVNfekczVFdxYmVBSHM2cXU2ajV0S1lZX0ItWHFoY2tPY0F3Q3lDMHN4TnZDZzNiMzdkV3VMR3IxbldvejhuNG40NzMwbVBBRnJfVTBVbmJrRVFnaUtGb0hvYVBlQUVTRHFqNUJNQXlBOHFJZVZBLVhPN2VKcGtmUWFuLU9KSkVHSWxVbXpnYWZ4dnNsOVVSUERhUQ?oc=5"
+        "https://news.google.com/rss/articles/CBMizgFBVV95cUxOS3pfSXBhNDRieXVDaXk3WldFU2cxaVlOel9lT2NxTGR3WlJ6MXhtelBBblNEV0xsYm1PdVNfekczVFdxYmVBSHM2cXU2ajV0S1lZX0ItWHFoY2tPY0F3Q3lDMHN4TnZDZzNiMzdkV3VMR3IxbldvejhuNG40NzMwbVBBRnJfVTBVbmJrRVFnaUtGb0hvYVBlQUVTRHFqNUJNQXlBOHFJZVZBLVhPN2VKcGtmUWFuLU9KSkVHSWxVbXpnYWZ4dnNsOVVSUERhUQ?oc=5",
+        "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSDY1ZmVyME5vQ2dyNnM5Wml1M1JSUXRFd3FCWTJuSXd0eE8wbTIzVE1SUWFTMC02ZE84SHozSlpJS0pTXzNpd1lPYlJvbVJVYndiQ0FLdnk5U2RxYjJWSUVMYWlFeDhwYW9qcUxmS3hTSjNkV1VLN2llbXgzbnVQYzdVb3NGRGctUVNZNjZ4ZWU2VUxFNnl5MUt0aW5BTjdvODQtSGdBaGdYTEFhUnJDMVd3QnVQbTcyaXBwVU1UUjJKRnhHNlRwN25uNUJWdms?oc=5"
       ]
     },
     "metronet-blog-sitemap": {
