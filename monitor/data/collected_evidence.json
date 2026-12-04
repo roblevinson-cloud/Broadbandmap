@@ -2,6 +2,28 @@
   "schema_version": 1,
   "records": [
     {
+      "id": "auto-54de1857616b56f3c342",
+      "provider": "Metronet",
+      "title": "Metronet",
+      "observed_date": "2026-12-03",
+      "detected_on": "2026-12-04",
+      "state": "KS",
+      "counties": [],
+      "city": null,
+      "matched_brightspeed_counties": [],
+      "encroachment": "state_only",
+      "stage": "announced",
+      "status": "planned",
+      "probability": 0.35,
+      "record_type": "automated_discovery",
+      "source_type": "search",
+      "source_name": "Bing web — Metronet construction",
+      "source_url": "https://www.metronetbusiness.com/outages",
+      "evidence_summary": "Automated discovery matched the provider and build-activity rules. Review the linked source before using the item quantitatively.",
+      "confidence": "medium",
+      "targets": {}
+    },
+    {
       "id": "auto-e6d465a4e8e3477ad0e2",
       "provider": "Metronet",
       "title": "Construction Hub - Metronet",
